@@ -45,7 +45,5 @@ temp/
 *.env.local
 *.local
 
-# Keep package manifests
-package.json
 
 # End of file

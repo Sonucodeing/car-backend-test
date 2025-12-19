@@ -1,0 +1,51 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Temp files
+.tmp/
+temp/
+
+# Lock files (optional - keep if you want deterministic installs)
+# package-lock.json
+# yarn.lock
+
+# Render / deploy specific
+/render.yaml
+
+# OneDrive / Windows placeholders
+~$*
+
+# Misc
+*.env.local
+*.local
+
+# Keep package manifests
+package.json
+
+# End of file

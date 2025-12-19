@@ -2,7 +2,7 @@
 
 // Function to check  Availability of car for a given Date
 
-import { sendMail } from "../configs/nodemailer.js";
+// import { sendMail } from "../configs/nodemailer.js";
 import Booking from "../model/Booking.js"
 import Car from "../model/car.js";
 
@@ -120,25 +120,13 @@ export const changeBookingStatus = async(req,res) =>{
         booking.status = status;
         await booking.save();
 
-        const userEmail = booking.user.email;
-        const userName = booking.user.name;
 
         // Email to the booking user
         if(status === "cancelled"){
-            await sendMail(
-                userEmail,
-                userName,
-                "Booking Cancelled 🚫",
-                `Hello ${userName},\n\nYour booking ${bookingId} has been cancelled.\n\nDriveEasy Car Rentals Team`
-            );
+         
             return res.json({success: true, message: "Booking Cancelled"});
         } else if(status === "confirmed"){
-            await sendMail(
-                userEmail,
-                userName,
-                "Booking Confirmed ✅",
-                `Hello ${userName},\n\nYour booking ${bookingId} has been confirmed.\n\nDriveEasy Car Rentals Team`
-            );
+        
             return res.json({success: true, message: "Booking Confirmed"});
         }
 
